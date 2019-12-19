@@ -5,13 +5,15 @@ In truth, Cortex.iot is a collection of systems working together to achieve a go
 ### It has 3 main parts.
 Hardware Network (hn) - System logic (si) - User Interface (ui)
 
-The hardware network is handled by Firmata vis Johnny-Five. 
+The system Logic starts the system and monitors it while the hardware network will collecting information and return it to the system Logic. The user interface makes this system presentable to users. 
+
+The hardware network is handled by [Firmata](https://github.com/firmata) via [Johnny-Five](http://johnny-five.io/). 
 
 The system Logic is the most complex part - Containing a server/database / and all addition logic
 
-The User interface is handled by Marko.js - rendering any UI we want
+The User interface is handled by [Marko.js](https://markojs.com/) - rendering any UI we want
 
-These 3 systems sit on top of Node.js.
+These 3 systems sit on top of [Node.js](https://nodejs.org/en/).
 
 ## Let's get started
 
